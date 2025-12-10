@@ -1,4 +1,8 @@
 pipeline {
+	
+	tools {
+  git 'Default'
+}
 		agent {
 				label {
 							label "qa"
